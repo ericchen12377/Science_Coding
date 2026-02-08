@@ -1,0 +1,147 @@
+Implement Self-Attention Mechanism
+Medium
+Deep Learning
+
+Implement the self-attention mechanism, a fundamental component of transformer models used in NLP and computer vision.
+
+Your task is to implement the self_attention function that computes attention output given Query (Q), Key (K), and Value (V) matrices.
+
+The self-attention formula is: Attention(Q, K, V) = softmax(Q * K^T / sqrt(d_k)) * V
+
+where d_k is the dimensionality of the key vectors (number of columns in K).
+
+Input:
+
+Q: Query matrix of shape (seq_len, d_k)
+K: Key matrix of shape (seq_len, d_k)
+V: Value matrix of shape (seq_len, d_v)
+Output:
+
+Attention output matrix of shape (seq_len, d_v)
+Steps:
+
+Compute attention scores: scores = Q * K^T / sqrt(d_k)
+Apply softmax row-wise to get attention weights (each row should sum to 1)
+Compute output: output = attention_weights * V
+Note: The helper function compute_qkv is provided to compute Q, K, V from input X and weight matrices.
+
+Example:
+Input:
+Q = np.array([
+    [
+        1,
+        0
+    ],
+    [
+        0,
+        1
+    ]
+])
+K = np.array([
+    [
+        1,
+        0
+    ],
+    [
+        0,
+        1
+    ]
+])
+V = np.array([
+    [
+        1,
+        2
+    ],
+    [
+        3,
+        4
+    ]
+])
+
+output = self_attention(Q, K, V)
+Output: [
+    [
+        1.660477,
+        2.660477
+    ],
+    [
+        2.339523,
+        3.339523
+    ]
+]
+Reasoning:
+Compute scores: Q @ K.T / sqrt(2) = [
+    [
+        0.707,
+        0
+    ],
+    [
+        0,
+        0.707
+    ]
+]
+Apply softmax row-wise: [
+    [
+        0.66,
+        0.34
+    ],
+    [
+        0.34,
+        0.66
+    ]
+]
+Multiply by V: attention_weights @ V gives the final contextualized output
+
+
+
+
+
+Self-attention is the core mechanism of the **Transformer** architecture (the technology behind ChatGPT). It allows a model to look at every other word in a sentence to understand the context of the word it is currently processing.
+
+### The Intuition: "Context is Everything"
+
+Imagine the sentence: *"The **bank** of the river was muddy, so I didn't go to the **bank** to deposit my check."*
+
+To a computer, the word "bank" is just a string of characters. **Self-attention** is what allows the model to realize that:
+
+* The first "bank" relates to "river" and "muddy."
+* The second "bank" relates to "deposit" and "check."
+
+By "attending" to these surrounding words, the model creates a unique representation for each instance of "bank" based on its specific context.
+
+---
+
+### How it Works: The Query, Key, and Value (QKV)
+
+To perform this calculation, the model converts every word into three different vectors. A common analogy is a **Library Search System**:
+
+1. **Query ():** This is what you are looking for (e.g., *"What words in this sentence help me understand word X?"*).
+2. **Key ():** This is the "label" or "tag" on every book in the library. The model compares your **Query** against every word's **Key** to see how relevant they are.
+3. **Value ():** This is the actual information contained in the book. Once the model finds a matching Key, it extracts the information from the **Value**.
+
+### The Mathematical Steps
+
+The output for each word is calculated using the **Scaled Dot-Product Attention** formula:
+
+1. **Dot Product ():** The model multiplies the Query of a word by the Keys of all other words. This creates a "score" showing how much focus to put on other words.
+2. **Scaling ():** The scores are divided by the square root of the dimension size to prevent the numbers from getting too large, which keeps the gradients stable during training.
+3. **Softmax:** This turns the scores into probabilities (0 to 1) that sum up to 100%. High scores stay high; low scores become nearly zero.
+4. **Weighted Sum ():** Finally, the model multiplies these probabilities by the **Value** vectors. This produces the final "context-aware" representation of the word.
+
+---
+
+### Key Differences: Self-Attention vs. Cross-Attention
+
+While both use the QKV logic, they differ in where the information comes from:
+
+| Feature | Self-Attention | Cross-Attention |
+| --- | --- | --- |
+| **Source** |  all come from the **same** sequence. |  comes from one sequence;  and  come from **another**. |
+| **Purpose** | Relates words within a single sentence to each other. | Relates two different sequences (e.g., English to French translation). |
+| **Where it lives** | Encoder and Decoder. | Decoder only. |
+
+> [!TIP
+]
+> **Multi-Head Attention** simply means the model does this process multiple times in parallel. One "head" might focus on grammar, another on the subject-verb relationship, and another on physical objects, allowing the model to capture multiple layers of meaning simultaneously.
+
+Would you like to see a step-by-step example of how these matrices are multiplied in a real transformer layer?

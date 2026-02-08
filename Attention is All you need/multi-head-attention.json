@@ -1,0 +1,100 @@
+Implement Multi-Head Attention
+Hard
+Deep Learning
+
+Implement the multi-head attention mechanism, a critical component of transformer models. You need to implement three functions:
+
+compute_qkv(X, W_q, W_k, W_v): Compute Query, Key, and Value matrices by multiplying input X with weight matrices. Returns a tuple (Q, K, V) where each has the same shape as X.
+
+self_attention(Q, K, V): Compute scaled dot-product attention for a single head. Returns the attention output with the same shape as V.
+
+multi_head_attention(Q, K, V, n_heads): Split Q, K, V into multiple heads along the feature dimension, compute self-attention for each head independently, and concatenate results. Returns output with the same shape as Q.
+
+Inputs:
+
+X: Input matrix of shape (seq_len, d_model) representing a sequence of token embeddings
+W_q, W_k, W_v: Weight matrices of shape (d_model, d_model)
+n_heads: Number of attention heads (must evenly divide d_model)
+Workflow: First call compute_qkv to get Q, K, V matrices, then pass them to multi_head_attention.
+
+Important: Use numerically stable softmax (subtract max before exponentiating) to prevent overflow.
+
+Example:
+Input:
+X = np.array([
+    [
+        1,
+        2,
+        3,
+        4
+    ],
+    [
+        5,
+        6,
+        7,
+        8
+    ]
+])  # shape (2,
+4): 2 tokens,
+4 features
+W_q = W_k = W_v = np.eye(4)  # Identity weights for simplicity
+Q, K, V = compute_qkv(X, W_q, W_k, W_v)  # Step 1: Get Q, K, V
+result = multi_head_attention(Q, K, V, n_heads=2)  # Step 2: Apply multi-head attention
+Output:
+result.shape = (2,
+4) — Two sequence positions,
+4 features (2 heads × 2 features per head)
+Reasoning:
+First, compute_qkv projects the input X into Q, K, V matrices. Then multi_head_attention splits each into 2 heads (each with 2 features), computes self-attention on each head independently, and concatenates the results back to the original dimension.
+
+
+In the Transformer architecture, **Multi-Head Attention (MHA)** is the mechanism that allows the model to jointly attend to information from different representation subspaces at different positions.
+
+The overall formula is a composition of two main parts: the **Single-Head Attention** and the **Multi-Head Aggregation**.
+
+---
+
+### 1. The Multi-Head Formula
+
+The complete multi-head attention operation is defined as:
+$$\text{MultiHead
+}(Q, K, V) = \text{Concat
+}(\text{head
+}_1, \dots, \text{head
+}_h)W^O$$
+
+Where each individual "head" is computed as:
+$$\text{head
+}_i = \text{Attention
+}(QW_i^Q, KW_i^K, VW_i^V)$$
+
+---
+
+### 2. The Single-Head (Scaled Dot-Product) Formula
+
+Each head uses the standard **Scaled Dot-Product Attention**:
+$$\text{Attention
+}(Q, K, V) = \text{softmax
+}\left(\frac{QK^T
+}{\sqrt{d_k
+    }nneg
+}\right)V$$
+---
+
+### 3. Component Breakdown
+
+The power of this formula lies in its **projection matrices**, which are learned during training:
+
+| Term | Symbol | Dimension | Description |
+| --- | --- | --- | --- |
+| **Input matrices** |  |  | Raw queries, keys, and values (often the same matrix in self-attention). |
+| **Projection weights** |  |  | Learned weights that project the input into a smaller subspace for head . |
+| **Scaling factor** |  | Scalar | Prevents the dot product from exploding in magnitude, which keeps the gradients stable. |
+| **Output projection** |  |  | A final learned matrix that mixes the insights from all heads back into the model's main dimension. |
+
+### Why use multiple heads?
+
+* **Parallelism:** One head can focus on the **subject-verb** relationship, another on **adjective-noun** pairs, and another on **long-range context**.
+* **Subspace learning:** By reducing the dimension of each head (typically ), the total computational cost is similar to single-head attention, but the model can "see" the data from  different perspectives simultaneously.
+
+Would you like me to walk through a numerical example of how these matrices are multiplied and concatenated?

@@ -1,0 +1,122 @@
+Implement Layer Normalization for Sequence Data
+Medium
+Machine Learning
+
+Implement a function to perform Layer Normalization on an input tensor. Given a 3D array representing batch_size, sequence length, and feature dimensions, normalize the data across the feature dimension for each sequence, then apply scaling and shifting parameters.
+
+Example:
+Input:
+np.random.seed(42); X = np.random.randn(2,
+2,
+3); gamma = np.ones(3).reshape(1,
+1,
+-1); beta = np.zeros(3).reshape(1,
+1,
+-1); layer_normalization(X, gamma, beta)
+Output: [
+    [
+        [
+            0.47373971 -1.39079736  0.91705765
+        ]
+  [
+            1.41420326 -0.70711154 -0.70709172
+        ]
+    ]
+ [
+        [
+            1.13192477  0.16823009 -1.30015486
+        ]
+  [
+            1.4141794  -0.70465482 -0.70952458
+        ]
+    ]
+]
+Reasoning:
+The function computes the mean and variance across the feature dimension (d_model=3) for each sequence, normalizes the input, then applies gamma=1 and beta=0, resulting in a normalized output with zero mean and unit variance scaled as is.
+
+
+Example:
+
+np.random.seed(42); X = np.random.randn(2,
+2,
+3); gamma = np.ones(3).reshape(1,
+1,
+-1); beta = np.zeros(3).reshape(1,
+1,
+-1); print(np.round(layer_normalization(X, gamma, beta),
+3))
+
+
+[
+    [
+        [
+            0.474,
+            -1.391,
+            0.917
+        ],
+        [
+            1.414,
+            -0.707,
+            -0.707
+        ]
+    ],
+    [
+        [
+            1.132,
+            0.168,
+            -1.3
+        ],
+        [
+            1.414,
+            -0.705,
+            -0.71
+        ]
+    ]
+]
+
+In deep learning, the "opposite" of Layer Normalization is usually considered to be **Batch Normalization**.
+
+While both techniques aim to stabilize training by re-centering and re-scaling data, they do so along completely different axes of the data tensor.
+
+### 1. The Dimensional Opposite: Batch Norm
+
+If you imagine your data as a 3D block (Batch, Height/Width, Channels), the difference is which "slice" of the block you use to calculate the average.
+
+* **Layer Normalization (LN):** Normalizes **across the features** of a single data point. It doesn't care about other items in the batch. It’s like a student being graded based solely on their own personal portfolio.
+* **Batch Normalization (BN):** Normalizes **across the batch** for a single feature. It looks at how every item in the current batch performed on a specific feature. It’s like a student being graded on a curve relative to the rest of the class.
+
+| Feature | Layer Norm (LN) | Batch Norm (BN) |
+| --- | --- | --- |
+| **Normalization Axis** | Across all features of one sample. | Across all samples for one feature. |
+| **Batch Size Dependency** | Independent (works with batch size of 1). | Dependent (needs large batches for stability). |
+| **Best Use Case** | RNNs, Transformers, NLP. | CNNs, Computer Vision. |
+| **Main Advantage** | Consistent behavior at train vs. test. | Provides a regularization effect. |
+
+---
+
+### 2. The Mathematical Opposite: Un-Normalization
+
+If you mean "opposite" in the sense of **reversing the math** (undoing the normalization to get back to the original values), it is the inverse transformation.
+
+The standard normalization formula is:
+
+
+The **opposite (inverse)** operation to recover  is:
+
+
+This is often used in **Generative Models** or during **Inference** when you want to turn a model's normalized output (like a generated image) back into pixels that a human can see.
+
+---
+
+### 3. The Conceptual "Midpoint": Group Norm
+
+Since LN and BN represent two extremes, researchers created **Group Normalization (GN)** as a middle ground.
+
+* **Layer Norm** is like Group Norm where the number of groups = 1.
+* **Instance Norm** (another variation) is like Group Norm where the number of groups = number of channels.
+
+> [!TIP
+]
+> **Why does this matter?** If your model is failing because your batch size is too small (e.g., training a high-resolution image model on a single GPU), switching from Batch Norm to its "opposite," Layer Norm (or Group Norm), will usually fix the instability.
+
+Would you like to see a diagram or a Python code snippet comparing how these two layers are applied to a 4D image tensor?
