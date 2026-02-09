@@ -1,0 +1,1485 @@
+1
+Matrix-Vector Dot Product
+easy
+Linear Algebra
+2
+Transpose of a Matrix
+easy
+Linear Algebra
+3
+Reshape Matrix
+easy
+Linear Algebra
+4
+Calculate Mean by Row or Column
+easy
+Linear Algebra
+5
+Scalar Multiplication of a Matrix
+easy
+Linear Algebra
+6
+Calculate Eigenvalues of a Matrix
+medium
+Linear Algebra
+7
+Matrix Transformation
+medium
+Linear Algebra
+8
+Calculate 2x2 Matrix Inverse
+easy
+Linear Algebra
+9
+Matrix times Matrix
+medium
+Linear Algebra
+10
+Calculate Covariance Matrix
+easy
+Statistics
+11
+Solve Linear Equations using Jacobi Method
+medium
+Linear Algebra
+12
+Singular Value Decomposition (SVD) of 2x2 Matrix
+hard
+Linear Algebra
+13
+Determinant of a 4x4 Matrix using Laplace's Expansion (hard)
+hard
+Linear Algebra
+14
+Linear Regression Using Normal Equation
+easy
+Machine Learning
+15
+Linear Regression Using Gradient Descent
+easy
+Machine Learning
+16
+Feature Scaling Implementation
+easy
+Machine Learning
+17
+K-Means Clustering
+medium
+Machine Learning
+18
+Implement K-Fold Cross-Validation
+medium
+Machine Learning
+19
+Principal Component Analysis (PCA) Implementation
+medium
+Machine Learning
+20
+Decision Tree Learning
+hard
+Machine Learning
+21
+Pegasos Kernel SVM Implementation
+hard
+Machine Learning
+22
+Sigmoid Activation Function Understanding
+easy
+Deep Learning
+23
+Softmax Activation Function Implementation
+easy
+Deep Learning
+24
+Single Neuron
+easy
+Deep Learning
+25
+Single Neuron with Backpropagation
+medium
+Deep Learning
+26
+Implementing Basic Autograd Operations
+medium
+Deep Learning
+27
+Transformation Matrix from Basis B to C
+easy
+Linear Algebra
+28
+SVD of a 2x2 Matrix
+hard
+Linear Algebra
+29
+Random Shuffle of Dataset
+easy
+Machine Learning
+30
+Batch Iterator for Dataset
+easy
+Machine Learning
+31
+Divide Dataset Based on Feature Threshold
+medium
+Machine Learning
+32
+Generate Sorted Polynomial Features
+medium
+Machine Learning
+33
+Generate Random Subsets of a Dataset
+medium
+Machine Learning
+34
+One-Hot Encoding of Nominal Values
+easy
+Machine Learning
+35
+Convert Vector to Diagonal Matrix
+easy
+Linear Algebra
+36
+Calculate Accuracy Score
+easy
+Machine Learning
+37
+Calculate Correlation Matrix
+medium
+Linear Algebra
+38
+Implement AdaBoost Fit Method
+hard
+Machine Learning
+39
+Implementation of Log Softmax Function
+easy
+Deep Learning
+40
+Implementing a Custom Dense Layer in Python
+hard
+Deep Learning
+41
+Simple Convolutional 2D Layer
+medium
+Deep Learning
+42
+Implement ReLU Activation Function
+easy
+Deep Learning
+43
+Implement Ridge Regression Loss Function
+easy
+Machine Learning
+44
+Leaky ReLU Activation Function
+easy
+Deep Learning
+45
+Linear Kernel Function
+easy
+Machine Learning
+46
+Implement Precision Metric
+easy
+Machine Learning
+47
+Implement Gradient Descent Variants with MSE Loss
+medium
+Machine Learning
+48
+Implement Reduced Row Echelon Form (RREF) Function
+medium
+Linear Algebra
+49
+Implement Adam Optimization Algorithm
+medium
+Deep Learning
+50
+Implement Lasso Regression using ISTA
+medium
+Machine Learning
+51
+Optimal String Alignment Distance
+easy
+NLP
+52
+Implement Recall Metric in Binary Classification
+easy
+Machine Learning
+53
+Implement Self-Attention Mechanism
+medium
+Deep Learning
+54
+Implementing a Simple RNN
+medium
+Deep Learning
+55
+2D Translation Matrix Implementation
+medium
+Linear Algebra
+56
+KL Divergence Between Two Normal Distributions
+easy
+Deep Learning
+57
+Gauss-Seidel Method for Solving Linear Systems
+medium
+Linear Algebra
+58
+Gaussian Elimination for Solving Linear Systems
+medium
+Linear Algebra
+59
+Implement Long Short-Term Memory (LSTM) Network
+medium
+Deep Learning
+60
+Implement TF-IDF (Term Frequency-Inverse Document Frequency)
+medium
+NLP
+61
+Implement F-Score Calculation for Binary Classification
+easy
+Machine Learning
+62
+Implement a Simple RNN with Backpropagation Through Time (BPTT)
+hard
+Deep Learning
+63
+Implement the Conjugate Gradient Method for Solving Linear Systems
+hard
+Linear Algebra
+64
+Implement Gini Impurity Calculation for a Set of Classes
+easy
+Machine Learning
+65
+Implement Compressed Row Sparse Matrix (CSR) Format Conversion
+easy
+Linear Algebra
+66
+Implement Orthogonal Projection of a Vector onto a Line
+easy
+Linear Algebra
+67
+Implement Compressed Column Sparse Matrix Format (CSC)
+easy
+Linear Algebra
+68
+Find the Image of a Matrix Using Row Echelon Form
+medium
+Linear Algebra
+69
+Calculate R-squared for Regression Analysis
+easy
+Machine Learning
+70
+Calculate Image Brightness
+easy
+Computer Vision
+71
+Calculate Root Mean Square Error (RMSE)
+easy
+Machine Learning
+72
+Calculate Jaccard Index for Binary Classification
+easy
+Machine Learning
+73
+Calculate Dice Score for Classification
+easy
+Machine Learning
+74
+Create Composite Hypervector for a Dataset Row
+medium
+Linear Algebra
+75
+Generate a Confusion Matrix for Binary Classification
+easy
+Machine Learning
+76
+Calculate Cosine Similarity Between Vectors
+easy
+Linear Algebra
+77
+Calculate Performance Metrics for a Classification Model
+medium
+Machine Learning
+78
+Descriptive Statistics Calculator
+easy
+Statistics
+79
+Binomial Distribution Probability
+medium
+Probability
+80
+Normal Distribution PDF Calculator
+medium
+Probability
+81
+Poisson Distribution Probability Calculator
+easy
+Probability
+82
+Grayscale Image Contrast Calculator
+easy
+Computer Vision
+83
+Dot Product Calculator
+easy
+Linear Algebra
+84
+Phi Transformation for Polynomial Features
+easy
+Linear Algebra
+85
+Positional Encoding Calculator
+hard
+Deep Learning
+86
+Detect Overfitting or Underfitting
+easy
+Machine Learning
+87
+Adam Optimizer
+medium
+Deep Learning
+88
+GPT-2 Text Generation
+hard
+NLP
+89
+The Pattern Weaver's Code
+medium
+Deep Learning
+90
+BM25 Ranking
+medium
+NLP
+91
+Calculate F1 Score from Predicted and True Labels
+easy
+Machine Learning
+92
+Linear Regression - Power Grid Optimization
+medium
+Machine Learning
+93
+Calculate Mean Absolute Error (MAE)
+easy
+Machine Learning
+94
+Implement Multi-Head Attention
+hard
+Deep Learning
+95
+Calculate the Phi Coefficient
+easy
+Statistics
+96
+Implement the Hard Sigmoid Activation Function
+easy
+Deep Learning
+97
+Implement the ELU Activation Function
+easy
+Deep Learning
+98
+Implement the PReLU Activation Function
+easy
+Deep Learning
+99
+Implement the Softplus Activation Function
+easy
+Deep Learning
+100
+Implement the Softsign Activation Function
+easy
+Deep Learning
+101
+Implement the GRPO Objective Function
+hard
+Reinforcement Learning
+102
+Implement the Swish Activation Function
+easy
+Deep Learning
+103
+Implement the SELU Activation Function
+easy
+Deep Learning
+104
+Binary Classification with Logistic Regression
+easy
+Machine Learning
+105
+Train Softmax Regression with Gradient Descent
+hard
+Machine Learning
+106
+Train Logistic Regression with Gradient Descent
+hard
+Machine Learning
+107
+Implement Masked Self-Attention
+medium
+Deep Learning
+108
+Measure Disorder in Apple Colors
+easy
+Machine Learning
+109
+Implement Layer Normalization for Sequence Data
+medium
+Machine Learning
+110
+Evaluate Translation Quality with METEOR Score
+medium
+NLP
+111
+Compute Pointwise Mutual Information
+medium
+NLP
+112
+Min-Max Scaling of Feature Values
+easy
+Data Preprocessing
+113
+Implement a Simple Residual Block with Shortcut Connection
+easy
+Deep Learning
+114
+Implement Global Average Pooling
+easy
+Deep Learning
+115
+Implement Batch Normalization for BCHW Input
+medium
+Deep Learning
+116
+Derivative of a Polynomial
+easy
+Calculus
+117
+Compute Orthonormal Basis for 2D Vectors
+medium
+Linear Algebra
+118
+Compute the Cross Product of Two 3D Vectors
+easy
+Linear Algebra
+119
+Solve System of Linear Equations Using Cramer's Rule
+medium
+Linear Algebra for Machine Learning
+120
+Bhattacharyya Distance Between Two Distributions
+easy
+Statistics
+121
+Vector Element-wise Sum
+easy
+Linear Algebra
+122
+Policy Gradient with REINFORCE
+hard
+Reinforcement Learning
+123
+Calculate Computational Efficiency of MoE
+easy
+Deep Learning
+124
+Implement the Noisy Top-K Gating Function
+medium
+Deep Learning
+125
+Implement a Sparse Mixture of Experts Layer
+hard
+Deep Learning
+126
+Implement Group Normalization
+medium
+Deep Learning
+127
+Find Captain Redbeard's Hidden Treasure
+medium
+Calculus
+128
+Dynamic Tanh: Normalization-Free Transformer Activation
+easy
+Deep Learning
+129
+Calculate Unigram Probability from Corpus
+easy
+NLP
+130
+Implement a Simple CNN Training Function with Backpropagation
+hard
+Deep Learning
+131
+Implement Efficient Sparse Window Attention
+medium
+Machine Learning
+132
+Simulate Markov Chain Transitions
+medium
+Probability
+133
+Implement Q-Learning Algorithm for MDPs
+medium
+Reinforcement Learning
+134
+Compute Multi-class Cross-Entropy Loss
+easy
+Deep Learning
+135
+Implement Early Stopping Based on Validation Loss
+easy
+Machine Learning
+136
+Calculate KL Divergence Between Two Multivariate Gaussian Distributions
+medium
+Probability
+137
+Implement a Dense Block with 2D Convolutions
+hard
+Deep Learning
+138
+Find the Best Gini-Based Split for a Binary Decision Tree
+medium
+Machine Learning
+139
+Elastic Net Regression via Gradient Descent
+medium
+Machine Learning
+140
+Bernoulli Naive Bayes Classifier
+medium
+Machine Learning
+141
+Shift and Scale Array to Target Range
+easy
+Machine Learning
+142
+Gridworld Policy Evaluation
+medium
+Reinforcement Learning
+143
+Instance Normalization (IN) Implementation
+medium
+Deep Learning
+144
+Apriori Frequent Itemset Mining
+medium
+Machine Learning
+145
+Adagrad Optimizer
+easy
+Deep Learning
+146
+Momentum Optimizer
+easy
+Deep Learning
+147
+GeLU Activation Function
+easy
+Deep Learning
+148
+Adamax Optimizer
+easy
+Deep Learning
+149
+Adadelta Optimizer
+medium
+Deep Learning
+150
+Nesterov Accelerated Gradient Optimizer
+easy
+Deep Learning
+151
+Dropout Layer
+medium
+Deep Learning
+152
+Implementing ROUGE Score
+medium
+Machine Learning
+153
+StepLR Learning Rate Scheduler
+easy
+Machine Learning
+154
+ExponentialLR Learning Rate Scheduler
+easy
+Machine Learning
+155
+CosineAnnealingLR Learning Rate Scheduler
+medium
+Machine Learning
+156
+Implement SwiGLU activation function
+easy
+Deep Learning
+157
+Implement the Bellman Equation for Value Iteration
+medium
+Reinforcement Learning
+158
+Epsilon-Greedy Action Selection for n-Armed Bandit
+medium
+Reinforcement Learning
+159
+Incremental Mean for Online Reward Estimation
+easy
+Reinforcement Learning
+160
+Mixed Precision Training
+medium
+Machine Learning
+161
+Exponential Weighted Average of Rewards
+easy
+Reinforcement Learning
+162
+Upper Confidence Bound (UCB) Action Selection
+easy
+Reinforcement Learning
+163
+Gradient Bandit Action Selection
+medium
+Reinforcement Learning
+164
+Gambler's Problem: Value Iteration
+hard
+Reinforcement Learning
+165
+Compute Discounted Return
+easy
+Reinforcement Learning
+166
+Evaluate Expected Value in a Markov Decision Process
+medium
+Reinforcement Learning
+167
+Calculate the Discounted Return for a Given Trajectory
+easy
+Reinforcement Learning
+168
+Calculate Conditional Probability from Data
+easy
+Probability
+169
+Implement AdamW Optimizer Step
+medium
+Optimization
+170
+Muon Optimizer Step with Matrix Preconditioning
+medium
+Optimization
+171
+Minimax Algorithm for Tic-Tac-Toe
+medium
+Game Theory
+172
+Muon Optimizer Update with Newton-Schulz Iteration
+medium
+Deep Learning
+173
+Implement K-Nearest Neighbors
+medium
+Machine Learning
+174
+Train a Simple GAN on 1D Gaussian Data
+hard
+Deep Learning
+175
+Implement the SARSA Algorithm on policy
+medium
+Reinforcement Learning
+176
+Chi-square Probability Distribution
+medium
+Probability
+177
+Implement MuonClip (qk-clip) for Stabilizing Attention
+medium
+Deep Learning
+178
+Implement Position-wise Feed-Forward Block with Residual and Dropout
+medium
+Deep Learning
+179
+Expected Value and Variance of an n-Sided Die
+easy
+Probability
+180
+Conditional Probability from Joint Distribution
+medium
+Probability
+181
+Sampling Distribution of the Mean
+easy
+Probability
+182
+Central Limit Theorem Simulation
+medium
+Probability
+183
+Calculate Portfolio Variance
+easy
+Financial Engineering
+184
+Empirical Probability Mass Function (PMF)
+easy
+Probability & Statistics
+185
+Optical Flow EPE with Masks (OmniWorld-style metric)
+medium
+Computer Vision
+186
+Gaussian Process for Regression
+hard
+Machine Learning
+187
+Build a Simple ETL Pipeline (MLOps)
+medium
+MLOps
+188
+Gradient Checkpointing
+easy
+Machine Learning
+189
+Implement Local Response Normalization (LRN)
+medium
+Deep Learning
+190
+Overlapping Max Pooling
+medium
+Deep Learning
+191
+PCA Color Augmentation
+hard
+Computer Vision
+192
+Implement the Huber Loss Function
+medium
+Machine Learning
+193
+Compute Confusion Matrix with Normalization
+medium
+Machine Learning
+194
+Implement Label Smoothing for Multi-Class Cross-Entropy
+medium
+Machine Learning
+195
+Matrix Determinant & Trace
+easy
+Linear Algebra
+196
+Warmup + Cosine Decay Schedule
+medium
+Optimization
+197
+Gradient Clipping by Global Norm
+medium
+Optimization
+198
+Implement Weight Decay as L2 Regularization
+easy
+Regularization
+199
+Early Stopping Based on Validation Loss Plateau
+easy
+Machine Learning
+200
+Implement RMSProp Optimizer
+medium
+Optimization
+201
+QR Decomposition
+hard
+Linear Algebra
+202
+Jacobian Matrix Calculation
+medium
+Calculus
+203
+Jensen-Shannon Divergence
+medium
+Information Theory
+204
+Mutual Information
+medium
+Information Theory
+205
+Entropy & Cross-Entropy
+medium
+Information Theory
+206
+Variational Inference: ELBO Computation
+hard
+Probabilistic ML
+207
+Monte Carlo Tree Search
+hard
+Reinforcement Learning
+208
+Flash Attention v1 - Forward Pass
+hard
+Deep Learning
+209
+GSPO: Group Sequence Policy Optimization
+hard
+Reinforcement Learning
+210
+Dr. GRPO: Complete Objective Function
+medium
+Reinforcement Learning
+211
+Two-Sample T-Test Implementation
+hard
+Statistics
+212
+Confidence Interval for Population Mean
+medium
+Statistics
+213
+Bayesian Inference for Beta-Binomial Model
+medium
+Statistics
+214
+Chain Rule for Composite Functions
+medium
+Calculus
+215
+Partial Derivatives of Multivariable Functions
+medium
+Calculus
+216
+Thanksgiving Feast Predictor: Softmax for Dish Selection
+easy
+Deep Learning
+217
+Derivatives of Activation Functions
+easy
+Deep Learning
+218
+Compute the Hessian Matrix
+medium
+Deep Learning
+219
+Derivative of Softmax
+medium
+Calculus
+220
+Derivative of Cross-Entropy Loss w.r.t. Logits
+medium
+Calculus
+221
+Newton's Method for Optimization
+medium
+Calculus
+222
+LoRA: Low-Rank Adaptation Forward Pass
+medium
+Deep Learning
+223
+QLoRA: Quantized Low-Rank Adaptation Forward Pass
+medium
+Deep Learning
+224
+Group Relative Advantage for GRPO
+easy
+Reinforcement Learning
+225
+KL Divergence Estimator for GRPO
+easy
+Reinforcement Learning
+226
+Pass@k and Majority Voting Evaluation Metrics
+easy
+Reinforcement Learning
+227
+Knowledge Distillation Loss
+medium
+Deep Learning
+228
+Budget-Constrained RL Loss
+medium
+Reinforcement Learning
+229
+Sparse MoE Top-K Routing
+medium
+Deep Learning
+230
+3D CNN Forward Pass Implementation
+hard
+Deep Learning
+231
+Temperature Decay Scheduler
+medium
+Deep Learning
+232
+PTX Loss for Catastrophic Forgetting Prevention (RLHF)
+medium
+Deep Learning
+233
+Inference Head Pruning for Transformers
+medium
+Deep Learning
+234
+Block-wise FP8 Quantization
+medium
+Deep Learning
+235
+Implement the SGTM Parameter Update Step
+medium
+Deep Learning
+236
+Mean Ablation for Circuit Discovery
+medium
+Deep Learning
+237
+Convert RGB Image to Grayscale
+easy
+Computer Vision
+238
+Flip an Image Horizontally or Vertically
+easy
+Computer Vision
+239
+Apply Zero Padding to an Image
+easy
+Computer Vision
+240
+Bilinear Image Resizing
+medium
+Computer Vision
+241
+Sobel Edge Detection
+medium
+Computer Vision
+242
+Non-Maximum Suppression for Object Detection
+hard
+Computer Vision
+243
+Compute Covariance from Joint Probability Mass Function
+medium
+Probability
+244
+Compute Total Probability using Law of Total Probability
+medium
+Probability
+245
+Hypergeometric Distribution PMF
+medium
+Probability
+246
+Birthday Problem Probability
+medium
+Probability
+247
+Negative Binomial Distribution Probability
+medium
+Probability
+248
+Calculate Model Inference Statistics for Monitoring
+easy
+MLOps
+249
+Calculate Batch Prediction Health Metrics
+easy
+MLOps
+250
+Calculate SLA Compliance Metrics for Model Service
+easy
+MLOps
+251
+Analyze Canary Deployment Health for Model Rollout
+medium
+MLOps
+252
+Data Quality Scoring for ML Pipelines
+medium
+MLOps
+253
+Feature Drift Detection using Population Stability Index
+medium
+MLOps
+254
+Silhouette Score for Clustering Evaluation
+medium
+Machine Learning
+255
+Implement Focal Loss for Imbalanced Classification
+medium
+Machine Learning
+256
+Calculate Davies-Bouldin Index for Clustering Evaluation
+medium
+Machine Learning
+257
+Compute Temporal Difference Error
+easy
+Reinforcement Learning
+258
+Calinski-Harabasz Index for Clustering Evaluation
+medium
+Machine Learning
+259
+Implement DBSCAN Clustering Algorithm
+medium
+Machine Learning
+260
+Calculate Expected Calibration Error (ECE)
+medium
+Machine Learning
+261
+Gaussian Naive Bayes Classifier
+medium
+Machine Learning
+262
+Implement the Mish Activation Function
+easy
+Deep Learning
+263
+Implement Binary Cross-Entropy Loss
+easy
+Deep Learning
+264
+Implement the Tanh Activation Function
+easy
+Deep Learning
+265
+Implement 2D Average Pooling
+easy
+Deep Learning
+266
+Implement the Hardtanh Activation Function
+easy
+Deep Learning
+267
+Implement Neural Memory Update with Surprise and Momentum
+medium
+Deep Learning
+268
+Implement Relativistic Critic Rewards for Adversarial Reasoning
+medium
+Deep Learning
+269
+A/B Test Statistical Analysis for Model Comparison
+hard
+MLOps
+270
+ML Pipeline DAG Scheduler with Critical Path Analysis
+hard
+MLOps
+271
+Implement Gated Attention
+medium
+Deep Learning
+272
+First-Visit Monte Carlo Prediction
+medium
+Reinforcement Learning
+273
+n-Step TD Prediction
+medium
+Reinforcement Learning
+274
+TD(llama) with Eligibility Traces
+hard
+Reinforcement Learning
+275
+Implement Stratified Train-Test Split
+medium
+Machine Learning
+276
+Implement ROC Curve Calculation
+medium
+Machine Learning
+277
+Calculate AUC (Area Under ROC Curve)
+medium
+Machine Learning
+278
+Implement Precision-Recall Curve
+medium
+Machine Learning
+279
+Calculate Matthews Correlation Coefficient
+medium
+Machine Learning
+280
+Implement RBF (Gaussian) Kernel Function
+medium
+Machine Learning
+281
+Implement Polynomial Kernel Function
+easy
+Machine Learning
+282
+Calculate SVM Margin Width
+easy
+Machine Learning
+283
+Implement Hinge Loss for SVM
+easy
+Machine Learning
+284
+Implement Entropy-based Split Selection
+medium
+Machine Learning
+285
+Decision Tree Pruning with Cost-Complexity
+medium
+Machine Learning
+286
+Implement Decision Tree for Regression
+medium
+Machine Learning
+287
+Implement GRU Cell
+medium
+Deep Learning
+288
+Implement Grid Search
+medium
+Machine Learning
+289
+Implement Xavier/Glorot Weight Initialization
+medium
+Deep Learning
+290
+Implement He Weight Initialization
+easy
+Deep Learning
+291
+Calculate Number of Parameters in Neural Network
+medium
+Deep Learning
+292
+Implement Gradient Clipping by Value
+easy
+Deep Learning
+293
+Calculate P50/P95/P99 Latency Percentiles
+easy
+Statistics
+294
+Implement INT8 Quantization
+medium
+Deep Learning
+295
+Implement Prediction Distribution Monitoring
+medium
+MLOps
+296
+Calculate Statistical Power for Experiment Design
+medium
+Statistics
+297
+Implement Request Batching for Inference
+medium
+MLOps
+298
+Implement mHC Forward Pass
+medium
+Deep Learning
+299
+Implement Tick Bars Sampling
+medium
+Financial Machine Learning
+300
+Implement Volume Bars Sampling
+medium
+Machine Learning
+301
+Implement Dollar Bars Sampling
+medium
+Machine Learning
+302
+Diffusion Reconstruction Loss
+medium
+Deep Learning
+303
+Forward Diffusion Process
+medium
+Deep Learning
+304
+Forward & Backward Diffusion Process
+medium
+Deep Learning
+305
+Implement Hard Voting Classifier
+easy
+Machine Learning
+306
+Implement Soft Voting Classifier
+medium
+Machine Learning
+307
+Implement Bagging Classifier from Scratch
+hard
+Machine Learning
+308
+Gradient Direction and Magnitude
+easy
+Machine Learning
+309
+Product Rule for Derivatives
+medium
+Machine Learning
+310
+Taylor Series Approximation
+easy
+Machine Learning
+311
+Classify Critical Points Using Second-Order Conditions
+medium
+Machine Learning
+312
+Quotient Rule for Derivatives
+medium
+Calculus
+313
+Numerical Gradient Checking
+medium
+Machine Learning
+314
+Lagrange Multipliers for Constrained Quadratic Optimization
+medium
+Machine Learning
+315
+Elo Rating System for Model Comparison
+medium
+Machine Learning
+316
+MMLU Log-Probability Scoring
+medium
+LLM
+317
+Rubric-Based LLM Judge Evaluation
+medium
+LLM
+318
+Boxed Answer Extraction for Math Benchmarks
+medium
+LLM
+319
+Math Answer Verification with Equivalence Checking
+medium
+LLM
+320
+Calculate Perplexity for Language Models
+easy
+NLP
+321
+BLEU Score for Text Generation
+medium
+NLP
+322
+Bradley-Terry Model for Pairwise Rankings
+medium
+NLP
+323
+Pairwise Preference Judge for LLM Comparison
+medium
+LLM
+324
+Code Execution Verifier for Programming Benchmarks
+medium
+LLM
+325
+Exact Match Score with Normalization
+easy
+NLP
+326
+MMLU Letter-Matching Evaluation
+medium
+NLP
+327
+Engram Context-Aware Gating
+medium
+Deep Learning
+328
+Vector Norms (L1/L2/Frobenius)
+easy
+Linear Algebra
+329
+Matrix Rank
+medium
+Linear Algebra
+330
+Compute the Null Space (Kernel) of a Matrix
+medium
+Linear Algebra
+331
+Check Linear Independence of Vectors
+easy
+Linear Algebra
+332
+Check if Matrix is Positive Definite
+medium
+Linear Algebra
+333
+LU Decomposition of a Square Matrix
+medium
+Linear Algebra
+334
+Cholesky Decomposition
+medium
+Linear Algebra
+335
+Train a Paris-Style Decentralized Expert Model
+medium
+Deep Learning
+336
+Compute Posterior Probability using Bayes' Theorem
+easy
+Probability
+337
+Maximum Likelihood Estimation for Gaussian Distribution
+medium
+Statistics
+338
+Maximum A Posteriori (MAP) Estimation for Bernoulli Parameter
+medium
+Machine Learning
+339
+Beta Distribution PDF and Statistics
+medium
+Statistics
+340
+Exponential Distribution PDF and CDF
+easy
+Statistics
+341
+Gaussian Mixture Model with EM Algorithm
+medium
+Machine Learning
+342
+Demonstrate Law of Large Numbers with Sampling
+easy
+Statistics
+343
+Implement Random Forest Feature Importance
+medium
+Machine Learning
+344
+Implement Gradient Boosting Regressor Step
+medium
+Machine Learning
+345
+Implement Out-of-Bag Score Calculation
+medium
+Machine Learning
+346
+Implement Stacking Classifier
+hard
+Machine Learning
+347
+XGBoost Objective Function Calculation
+medium
+Machine Learning
+348
+Domain Expert Model Fusion
+medium
+Machine Learning
+349
+Implement Kernel PCA with RBF Kernel
+hard
+Machine Learning
+350
+Calculate Explained Variance Ratio for PCA
+medium
+Machine Learning
+351
+Implement LLE (Locally Linear Embedding)
+hard
+Machine Learning
+352
+Implement t-SNE Gradient Calculation
+medium
+Machine Learning
+353
+Reconstruction Error from PCA
+medium
+Machine Learning
+354
+Handle Missing Data with Imputation
+medium
+Data Preprocessing
+355
+Outlier Detection and Removal Using IQR Method
+medium
+Data Preprocessing
+356
+Label Encoding for Ordinal Variables
+easy
+Data Preprocessing
+357
+Handle Imbalanced Data with SMOTE
+medium
+Data Preprocessing
+358
+Implement Core MDN Residualization
+hard
+Deep Learning
+359
+Distance Correlation for Measuring Metadata Dependence
+medium
+Deep Learning
+360
+MDN with Label Collinearity Control
+hard
+Deep Learning
+361
+Fine-Tune Model Weights with RLHF Policy Gradient
+medium
+Reinforcement Learning
+362
+Implement K-Means++ Initialization
+medium
+Machine Learning
+363
+Implement Mini-Batch K-Means
+medium
+Machine Learning
+364
+Implement Hierarchical Clustering (Agglomerative)
+medium
+Machine Learning
+365
+Implement Gaussian Mixture Model (GMM) E-step
+medium
+Machine Learning
+366
+Implement Gaussian Mixture Model (GMM) M-step
+medium
+Machine Learning
+367
+Implement Isolation Forest for Anomaly Detection
+medium
+Machine Learning
+368
+Calculate BIC/AIC for Model Selection
+medium
+Machine Learning
+369
+NEW
+Implement Xavier/Glorot Weight Initialization
+easy
+Deep Learning
+370
+Implement He Weight Initialization for Neural Networks
+medium
+Deep Learning
+371
+Calculate Number of Parameters in Neural Network
+easy
+Deep Learning

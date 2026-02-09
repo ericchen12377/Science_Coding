@@ -1,0 +1,181 @@
+Single Neuron with Backpropagation
+Medium
+Deep Learning
+
+Write a Python function that simulates a single neuron with sigmoid activation, and implements backpropagation to update the neuron's weights and bias. The function should take a list of feature vectors, associated true binary labels, initial weights, initial bias, a learning rate, and the number of epochs. The function should update the weights and bias using gradient descent based on the MSE loss, and return the updated weights, bias, and a list of MSE values for each epoch, each rounded to four decimal places.
+
+Example:
+Input:
+features = [
+    [
+        1.0,
+        2.0
+    ],
+    [
+        2.0,
+        1.0
+    ],
+    [
+        -1.0,
+        -2.0
+    ]
+], labels = [
+    1,
+    0,
+    0
+], initial_weights = [
+    0.1,
+    -0.2
+], initial_bias = 0.0, learning_rate = 0.1, epochs = 2
+Output:
+updated_weights = [
+    0.1036,
+    -0.1425
+], updated_bias = -0.0167, mse_values = [
+    0.3033,
+    0.2942
+]
+Reasoning:
+The neuron receives feature vectors and computes predictions using the sigmoid activation. Based on the predictions and true labels, the gradients of MSE loss with respect to weights and bias are computed and used to update the model parameters across epochs.
+
+To implement the code you provided, you used **Mean Squared Error (MSE)** as the loss function and the **Sigmoid** function for activation.
+
+Here are the mathematical formulas used in each step of your code:
+
+### 1. Forward Pass
+
+The input is transformed linearly and then passed through an activation function.
+
+* **Linear Combination ():**
+$$z = \sum_{i=1
+}^{n
+} w_i x_i + b = W \cdot X + b$$
+
+* **Sigmoid Activation ( or ):**
+$$a = \sigma(z) = \frac{
+    1
+}{
+    1 + e^{-z
+    }
+}$$
+
+
+
+---
+
+### 2. Loss Function (MSE)
+
+The Mean Squared Error measures the average squared difference between the predicted values () and the true labels ().
+
+$$L = \frac{
+    1
+}{
+    2N
+} \sum_{i=1
+}^{N
+} (y_i - \hat{y
+}_i)^2$$
+
+---
+
+### 3. Backpropagation (The Chain Rule)
+
+To update the weights, we need the gradient of the loss with respect to the weights () and bias ().
+
+**The Chain Rule for one weight :**
+$$\frac{
+    \partial L
+}{
+    \partial w_i
+} = \frac{
+    \partial L
+}{
+    \partial a
+} \cdot \frac{
+    \partial a
+}{
+    \partial z
+} \cdot \frac{
+    \partial z
+}{
+    \partial w_i
+}$$
+
+**Individual Partial Derivatives:**
+
+* **Loss w.r.t Prediction:** 
+$$\frac{
+    \partial L
+}{
+    \partial a
+} = \frac{
+    \partial L
+}{
+    \partial \hat{y
+    }_i
+} \cdot \frac{
+    \partial \hat{y
+    }_i
+}{
+    \partial a
+}$$
+
+* **Prediction w.r.t Linear Input:** 
+$$\frac{
+    \partial a
+}{
+    \partial z
+} = \sigma'(z)$$
+
+* **Linear Input w.r.t Weight:** 
+$$\frac{
+    \partial z
+}{
+    \partial w_i
+} = x_i$$
+
+* **Linear Input w.r.t Bias:** 
+$$\frac{
+    \partial z
+}{
+    \partial b
+} = 1$$
+
+**Combined Gradient (Delta ):**
+$$\Delta w_i = \frac{
+    \partial L
+}{
+    \partial w_i
+} \cdot \text{learning rate
+}$$
+
+---
+
+### 4. Parameter Updates
+
+Finally, we move the weights in the opposite direction of the gradient to minimize the loss.
+
+* **Weight Update:**
+$$w_i = w_i - \text{learning rate
+} \cdot \Delta w_i$$
+
+* **Bias Update:**
+$$b = b - \text{learning rate
+} \cdot \Delta b$$
+
+
+*(Where  is the `learning_rate`)*
+
+---
+
+### Summary Table of Variables
+
+| Symbol | Code Variable | Meaning |
+| --- | --- | --- |
+|  | `features` | Input data |
+|  | `labels` | Ground truth |
+|  | `predictions` | Output of the sigmoid |
+|  | `learning_rate` | Step size for updates |
+|  | `len(y)` | Number of samples |
+
+Would you like me to explain how the formula changes if you were to use **Cross-Entropy Loss** instead of MSE? (This is a more common choice for sigmoid neurons).

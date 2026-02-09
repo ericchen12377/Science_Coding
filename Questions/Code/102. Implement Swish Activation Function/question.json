@@ -1,0 +1,12 @@
+Implement the Swish Activation Function
+Easy
+Deep Learning
+
+Implement the Swish activation function, a self-gated activation function that has shown superior performance in deep neural networks compared to ReLU. Your task is to compute the Swish value for a given input.
+
+Example:
+Input:
+swish(1)
+Output: 0.7311
+Reasoning:
+For x = 1, the Swish activation outputs 0.7311. Notice that for positive inputs, Swish returns a value close to but slightly less than x itself, due to the self-gating mechanism.

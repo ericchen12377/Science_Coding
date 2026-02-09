@@ -1,0 +1,131 @@
+Implement SwiGLU activation function
+Easy
+Deep Learning
+
+Implement a Python function that applies the SwiGLU activation function to a NumPy array. Assume the input array has already been passed through a linear projection and has shape (batch_size,
+2d). Round each output to four decimal places and return the result as a NumPy array of the shape (batch_size, d).
+
+Example:
+Input:
+np.array([
+    [
+        1,
+        -1,
+        1000,
+        -1000
+    ]
+])
+Output: [
+    [1000., 0.
+    ]
+]
+Reasoning:
+The input is of shape (1,
+4), so it is split into x1 = [
+    1,
+    -1
+] and x2 = [
+    1000,
+    -1000
+]. The sigmoid of 1000 is approximately 1, and the sigmoid of -1000 is approximately 0 due to saturation. Thus, Swish(1000) ≈ 1000 x 1 = 1000 and Swish(-1000) ≈ -1000 x 0 = 0. Then, SwiGLU = x1 * Swish(x2) = [
+    1 x 1000,
+    -1 x 0
+] = [
+    1000,
+    0
+].
+
+
+The SwiGLU (Swish-Gated Linear Unit) activation function is a high-performance variant of the Gated Linear Unit (GLU) that has become the standard in modern Large Language Models, such as LLaMA and PaLM.   
+
+It was introduced by Noam Shazeer in the 2020 paper "GLU Variants Improve Transformer", which demonstrated that replacing standard ReLU or GeLU activations with SwiGLU consistently improves model performance.
+
+1. The Mathematical Definition
+SwiGLU is a "gated" activation. It takes an input, splits it into two parts, applies a non-linear transformation to one part (the "gate"), and multiplies it by the other.   
+
+The formula is defined as:
+
+SwiGLU(x,W,V,b,c)=Swish 
+β
+​
+ (xW+b)⊗(xV+c)
+In common practice (like the problem on Deep-ML), the bias terms are often omitted, and the input is pre-split into two halves, x 
+1
+​
+  and x 
+2
+​
+ :
+
+SwiGLU(x 
+1
+​
+ ,x 
+2
+​
+ )=Swish(x 
+1
+​
+ )⋅x 
+2
+​
+ 
+Where the Swish function is:
+
+Swish(x)=x⋅σ(βx)
+(Usually β=1, making it equivalent to the SiLU activation).   
+
+2. Why is it better than ReLU?
+SwiGLU offers several architectural advantages over traditional activations like ReLU:
+
+No "Dying ReLU" Problem: Because Swish is a smooth, non-monotonic function, it doesn't suffer from neurons completely "dying" (outputting zero permanently) like ReLU does when inputs are negative.
+
+Controllable Gating: The second linear branch (x 
+2
+​
+ ) acts as a gate that controls how much information from the first branch passes through. This allows the model to learn complex multiplicative interactions between features.   
+
+Smoothness: The function is continuously differentiable, which helps with gradient flow during backpropagation and leads to more stable training.   
+
+3. Implementation Logic
+To implement SwiGLU in a neural network layer, you typically:
+
+Project: Multiply the input by a weight matrix that outputs 2d dimensions.
+
+Split: Divide the result into two chunks of size d.
+
+Activate: Apply Swish to the first chunk.
+
+Gating: Multiply the activated first chunk by the second chunk element-wise.
+
+Example Walkthrough
+If your input is [
+    1,
+    -1,
+    1000,
+    -1000
+]:
+
+Split: x 
+1
+​
+ =[
+    1,−1
+] and x 
+2
+​
+ =[
+    1000,−1000
+].
+
+Calculate Swish: Swish(1000)≈1000 (since σ(1000)≈1).
+
+Multiply: The output is the element-wise product of x 
+1
+​
+  and the activated x 
+2
+​
+ .
+
+Would you like me to write the Python/NumPy code to solve the Deep-ML problem based on this logic?
